@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knot Your Average Crochet | شنط وكوستر وديكور كروشيه ومكرمية هاند ميد في مصر</title>
+<meta name="description" content="منتجات كروشيه ومكرمية هاند ميد: شنط، كوستر، ماسك أواني سخنة، دريم كاتشر، وسلال تنظيم. شحن لجميع محافظات مصر، والطلب عن طريق إنستجرام.">
+<meta property="og:title" content="Knot Your Average Crochet">
+<meta property="og:description" content="100% handmade. 0% ordinary. كروشيه ومكرمية هاند ميد، شحن لكل مصر.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --olive:#6B6B3A; --olive-dark:#55552d; --cream:#F5EFE6; --brown:#3B2A20; --beige:#C9B79C;
+  --serif:"Fraunces", Georgia, serif;
+  --sans:"IBM Plex Sans Arabic", Tahoma, "Segoe UI", sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--brown);line-height:1.8;font-size:1.05rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
+.wrap{max-width:1040px;margin-inline:auto;padding-inline:1.25rem}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:.4rem}
+.sub{color:#6a5a4c;max-width:44ch;margin-bottom:2rem}
+section{padding-block:4rem}
+
+/* buttons */
+.btn{display:inline-block;background:var(--cream);color:var(--olive-dark);font-weight:600;text-decoration:none;padding:.75rem 1.5rem;border-radius:999px;border:2px solid var(--cream);transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:var(--cream)}
+.btn.dark{background:var(--olive);color:var(--cream);border-color:var(--olive)}
+.btn.dark:hover{background:transparent;color:var(--olive-dark)}
+.btn.ghost{background:transparent;color:var(--cream)}
+.btn.ghost:hover{background:var(--cream);color:var(--olive-dark)}
+
+/* stitched photo slot: the dashed line is the "stitch" */
+.ph{aspect-ratio:4/5;background:var(--beige);position:relative;display:grid;place-items:center;text-align:center;color:var(--olive-dark);font-size:.9rem;padding:1rem}
+.ph::after{content:"";position:absolute;inset:8px;border:2px dashed var(--cream);pointer-events:none}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* hero */
+.hero{background:var(--olive);color:var(--cream);padding-block:4.5rem 5rem}
+.hero .wrap{display:grid;gap:2.5rem;grid-template-columns:1.2fr 1fr;align-items:center}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);direction:ltr;text-align:left;letter-spacing:-.01em}
+.hero h1 em{display:block;font-weight:500}
+.tag{font-family:var(--serif);direction:ltr;text-align:left;font-style:italic;font-size:1.25rem;margin:1rem 0 1.25rem;color:var(--beige)}
+.hero p.lead{max-width:36ch;margin-bottom:1.75rem}
+.hero .btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.hero .ph{background:var(--olive-dark)}
+.hero .ph::after{border-color:var(--beige)}
+.hero .ph{color:var(--beige)}
+
+/* shop */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2rem 1.5rem}
+.item h3{font-size:1.35rem;margin-top:.9rem}
+.item .ar{font-family:var(--sans);font-size:1.05rem;font-weight:600;margin-bottom:.15rem}
+.item p{font-size:.95rem;color:#6a5a4c}
+.price{display:block;margin:.4rem 0 .6rem;font-weight:600;color:var(--olive-dark)}
+.item a.btn{padding:.45rem 1.1rem;font-size:.95rem}
+
+/* order steps (a real sequence) */
+.steps{background:var(--brown);color:var(--cream)}
+.steps .sub{color:var(--beige)}
+.steps ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px dashed var(--beige);padding-top:1rem}
+.steps li::before{content:counter(s);font-family:var(--serif);font-size:2rem;color:var(--beige);display:block}
+.steps strong{display:block;font-size:1.1rem}
+
+/* info */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2.5rem}
+.info h3{font-size:1.4rem;margin-bottom:.5rem}
+.info ul{padding-inline-start:1.2rem}
+.info li{margin-bottom:.35rem}
+
+/* reviews */
+.reviews{background:#ece3d4}
+.rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.rev .ph{aspect-ratio:3/4;background:var(--cream)}
+.rev .ph::after{border-color:var(--beige)}
+
+/* about + footer */
+.about p{max-width:52ch;margin-bottom:1rem}
+footer{background:var(--olive);color:var(--cream);padding-block:3rem;text-align:center}
+footer .brand{font-family:var(--serif);font-size:1.6rem;direction:ltr;margin-bottom:.4rem}
+footer .btns{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap;margin:1.25rem 0}
+footer small{color:var(--beige)}
+
+/* sticky order bar on phones */
+.bar{display:none}
+@media (max-width:700px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero .ph{order:-1;aspect-ratio:16/10}
+  section{padding-block:3rem}
+  body{padding-bottom:4.5rem}
+  .bar{display:block;position:fixed;inset-inline:0;bottom:0;background:var(--cream);border-top:2px dashed var(--beige);padding:.7rem 1rem;text-align:center;z-index:5}
+  .bar .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Knot your <em>average crochet.</em></h1>
+      <p class="tag">100% handmade. 0% ordinary.</p>
+      <p class="lead">شنط وكوستر وماسكات سخنة ودريم كاتشر وسلال تنظيم، متشغّلة بإيدينا من كروشيه ومكرمية. بنشحن لجميع محافظات مصر.</p>
+      <div class="btns">
+        <a class="btn" href="https://www.instagram.com/knotyouraveragecrochett/" target="_blank" rel="noopener">اطلب على إنستجرام</a>
+        <a class="btn ghost" href="#shop">شوف المنتجات</a>
+      </div>
+    </div>
+    <!-- ضع هنا أحسن صورة عندك: <img src="images/hero.jpg" alt="كوستر كروشيه بني مع كوباية قهوة"> -->
+    <div class="ph" role="img" aria-label="مكان صورة رئيسية">صورة رئيسية<br>(أحسن منتج عندك)</div>
+  </div>
+</header>
+
+<main>
+<section id="shop">
+  <div class="wrap">
+    <h2>Shop</h2>
+    <p class="sub">كل قطعة بتتعمل بعد ما تطلبها، وتقدر تختار اللون. الأسعار بتتحدد حسب المقاس والخامة.</p>
+
+    <!-- لتغيير صورة منتج: امسح div.ph وحط مكانه <img> جوه نفس العنصر، أو حط الصورة داخل div.ph -->
+    <div class="grid">
+      <article class="item">
+        <div class="ph" role="img" aria-label="مكان صورة شنطة كروشيه">صورة الشنط</div>
+        <h3>Bags</h3><div class="ar">شنط كروشيه</div>
+        <p>شنط يد وكتف بألوان تختارها.</p>
+        <span class="price">اسأل عن السعر</span>
+        <a class="btn dark" href="https://www.instagram.com/knotyouraveragecrochett/" target="_blank" rel="noopener">اطلب على إنستجرام</a>
+      </article>
+      <article class="item">
+        <div class="ph" role="img" aria-label="مكان صورة كوستر">صورة الكوستر</div>
+        <h3>Coasters</h3><div class="ar">كوستر كروشيه ومكرمية</div>
+        <p>أطقم بأحجام وألوان مختلفة، تنفع هدية.</p>
+        <span class="price">اسأل عن السعر</span>
+        <a class="btn dark" href="https://www.instagram.com/knotyouraveragecrochett/" target="_blank" rel="noopener">اطلب على إنستجرام</a>
+      </article>
+      <article class="item">
+        <div class="ph" role="img" aria-label="مكان صورة ماسك أواني سخنة">صورة ماسك السخن</div>
+        <h3>Pot holders</h3><div class="ar">ماسك أواني سخنة</div>
+        <p>سميك وعملي، يحمي إيدك وشكله يزيّن المطبخ.</p>
+        <span class="price">اسأل عن السعر</span>
+        <a class="btn dark" href="https://www.instagram.com/knotyouraveragecrochett/" target="_blank" rel="noopener">اطلب على إنستجرام</a>
+      </article>
+      <article class="item">
+        <div class="ph" role="img" aria-label="مكان صورة دريم كاتشر">صورة الدريم كاتشر</div>
+        <h3>Dream catchers</h3><div class="ar">دريم كاتشر</div>
+        <p>للحيطة أو للعربية أو هدية مميزة.</p>
+        <span class="price">اسأل عن السعر</span>
+        <a class="btn dark" href="https://www.instagram.com/knotyouraveragecrochett/" target="_blank" rel="noopener">اطلب على إنستجرام</a>
+      </article>
+      <article class="item">
+        <div class="ph" role="img" aria-label="مكان صورة سلال تنظيم">صورة السلال</div>
+        <h3>Home &amp; organization</h3><div class="ar">سلال تنظيم وديكور</div>
+        <p>لأدوات المكياج والعناية أو لأي ركن في البيت.</p>
+        <span class="price">اسأل عن السعر</span>
+        <a class="btn dark" href="https://www.instagram.com/knotyouraveragecrochett/" target="_blank" rel="noopener">اطلب على إنستجرام</a>
+      </article>
+      <article class="item">
+        <div class="ph" role="img" aria-label="مكان صورة مفرش">صورة المفارش</div>
+        <h3>Table mats</h3><div class="ar">مفارش بحواف مكرمية</div>
+        <p>مفارش صغيرة تكمّل ركن القهوة.</p>
+        <span class="price">اسأل عن السعر</span>
+        <a class="btn dark" href="https://www.instagram.com/knotyouraveragecrochett/" target="_blank" rel="noopener">اطلب على إنستجرام</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="order">
+  <div class="wrap">
+    <h2>How to order</h2>
+    <p class="sub">الطلب كله بيتم في رسائل إنستجرام، من غير تسجيل ولا حساب.</p>
+    <ol>
+      <li><strong>اختار المنتج</strong>صوّر اللي عجبك من الموقع أو من الصفحة.</li>
+      <li><strong>ابعت رسالة</strong>اضغط "اطلب على إنستجرام" واكتب المنتج واللون.</li>
+      <li><strong>نتفق على التفاصيل</strong>السعر ومدة التنفيذ وطريقة الدفع.</li>
+      <li><strong>نشحنلك</strong>لأي محافظة في مصر.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="info">
+  <div class="wrap">
+    <h2>Shipping &amp; payment</h2>
+    <p class="sub">كل اللي محتاج تعرفه قبل ما تطلب.</p>
+    <div class="info">
+      <div>
+        <h3>الشحن</h3>
+        <ul>
+          <li>شحن لجميع محافظات مصر</li>
+          <li>مدة الشحن: <b>[٢–٤ أيام]</b> بعد التنفيذ</li>
+          <li>سعر الشحن: <b>[يتحدد حسب المحافظة]</b></li>
+          <li>تغليف محكم يحمي القطع الرقيقة</li>
+        </ul>
+      </div>
+      <div>
+        <h3>التنفيذ والدفع</h3>
+        <ul>
+          <li>القطع الجاهزة: <b>[ملحوظة بمدة التسليم]</b></li>
+          <li>الطلبات الخاصة بألوان من اختيارك: <b>[٥–٧ أيام]</b></li>
+          <li>طرق الدفع: <b>[إنستا باي / فودافون كاش / دفع عند الاستلام]</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2>Love notes from clients</h2>
+    <p class="sub">آراء عملائنا. حط هنا سكرينات الرسائل من الهايلايت.</p>
+    <div class="rev">
+      <div class="ph" role="img" aria-label="مكان رأي عميل">رأي عميل</div>
+      <div class="ph" role="img" aria-label="مكان رأي عميل">رأي عميل</div>
+      <div class="ph" role="img" aria-label="مكان رأي عميل">رأي عميل</div>
+      <div class="ph" role="img" aria-label="مكان رأي عميل">رأي عميل</div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>Knot Your Average Crochet مشروع هاند ميد بنعمل فيه منتجات كروشيه ومكرمية للبيت وللاستخدام اليومي.</p>
+    <p>بنختار خامات دافية وألوان هادية، وكل قطعة بتتشغّل باليد من أول عقدة. هدفنا إن حاجاتك البسيطة تبقى مختلفة، ومش عادية.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">Knot Your Average Crochet</div>
+    <p>جاهز تطلب قطعتك؟ كلمنا على إنستجرام.</p>
+    <div class="btns">
+      <a class="btn" href="https://www.instagram.com/knotyouraveragecrochett/" target="_blank" rel="noopener">اطلب على إنستجرام</a>
+      <a class="btn ghost" href="https://www.instagram.com/knotyouraveragecrochett" target="_blank" rel="noopener">تابعنا @knotyouraveragecrochett</a>
+    </div>
+    <small>© Knot Your Average Crochet</small>
+  </div>
+</footer>
+
+<div class="bar"><a class="btn dark" href="https://www.instagram.com/knotyouraveragecrochett/" target="_blank" rel="noopener">اطلب على إنستجرام</a></div>
+
+</body>
+</html>
