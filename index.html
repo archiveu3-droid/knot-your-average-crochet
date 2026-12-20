@@ -53,6 +53,14 @@ section{padding-block:4rem}
 .hero .ph::after{border-color:var(--beige)}
 .hero .ph{color:var(--beige)}
 
+.hero .ph{
+  width:340px;          /* عرض ثابت على الكمبيوتر */
+  max-width:100%;
+  aspect-ratio:4/5;     /* الطول 425px تقريباً */
+  justify-self:center;  /* في نص العمود */
+}
+
+
 /* shop */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2rem 1.5rem}
 .item h3{font-size:1.35rem;margin-top:.9rem}
@@ -92,7 +100,7 @@ footer small{color:var(--beige)}
 .bar{display:none}
 @media (max-width:700px){
   .hero .wrap{grid-template-columns:1fr}
-  .hero .ph{order:-1;aspect-ratio:16/10}
+  .hero .ph{order:-1;width:260px;aspect-ratio:1/1;max-width:100%}
   section{padding-block:3rem}
   body{padding-bottom:4.5rem}
   .bar{display:block;position:fixed;inset-inline:0;bottom:0;background:var(--cream);border-top:2px dashed var(--beige);padding:.7rem 1rem;text-align:center;z-index:5}
@@ -114,10 +122,10 @@ footer small{color:var(--beige)}
         <a class="btn ghost" href="#shop">شوف المنتجات</a>
       </div>
     </div>
-    </div>
     <div class="ph"><img src="Images/909810144_17903704992416732_5793294578118474657_n.jpg" alt="كوستر كروشيه بني مع كوباية قهوة"></div>
   </div>
 </header>
+
 <main>
 <section id="shop">
   <div class="wrap">
